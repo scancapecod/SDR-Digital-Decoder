@@ -29,3 +29,14 @@ Please review the included Community Use License and Third-Party Notices before 
 ## Credits
 
 Conceived by KC1UA - Built by ChatGPT
+
+## Screenshots
+
+### Main Application Window
+![SDR Digital Decoder Main Window](MainScreen.png)
+
+### Digital Decoding in Progress
+![DMR Digital Decoding](Decoding.png)
+
+### Recordings Library
+![Recordings Library](recordings.png)
