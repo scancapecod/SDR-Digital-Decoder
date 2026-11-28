@@ -29,6 +29,7 @@ Please review the included Community Use License and Third-Party Notices before 
 ## Credits
 
 Conceived by KC1UA - Built by ChatGPT
+
 Special thanks to the creator of DSD-neo, our "under the hood" engine.
 
 ## Screenshots
